@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота 6</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Публічне управління та адміністрування</h1>
+
+        <nav>
+            <ul class="navigation">
+                <li><a href="./index.html">Головна</a></li>
+                <li><a href="./group.html">Розробники</a></li>
+                <li><a href="./competencies.html">Компетенції</a></li>
+                <li><a href="./components.html">Компоненти</a></li>
+                <li><a href="./graph.html">Схема</a></li>
+                <li><a href="./reports.html">Звіти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="about-program">
+            <p class="subtitle">Рівень вищої освіти: магістр</p>
+            <p class="subtitle">Галузь знань: D - Бізнес, адміністрування та право</p>
+            <p class="subtitle">Спеціальність: D4 - Публічне управління та адміністрування</p>
+
+            <h2>Мета освітньо-професійної програми</h2>
+
+            <p>
+                Професійна підготовка висококваліфікованих відповідальних фахівців 
+                за спеціальністю D4 "Публічне управління та адміністрування", 
+                які спроможні розробляти, аналізувати й реалізовувати публічну політику; 
+                творчо, ефективно й результативно виконувати управлінські функції та 
+                надавати адміністративні послуги; сприяти інноваційним процесам у суспільстві 
+                з метою утвердження соціальної справедливості, демократії, забезпечення прав 
+                і свобод людини, сталого розвитку на основі світових та європейських стандартів.
+            </p>
+        </section>
+
+        <section class="developers-section">
+
+            <h2>Розробники освітньої програми</h2>
+
+            <div class="developers">
+
+                <div class="developer-card">
+                    <img src="./assets/developer1.jpg" alt="Розробник">
+                    <h3>Петро Петренко</h3>
+                    <p>Гарант освітньої програми</p>
+                </div>
+
+                <div class="developer-card">
+                    <img src="./assets/developer2.jpg" alt="Розробник">
+                    <h3>Іван Іваненко</h3>
+                    <p>Доцент кафедри</p>
+                </div>
+
+                <div class="developer-card">
+                    <img src="./assets/developer3.jpg" alt="Розробник">
+                    <h3>Марія Коваль</h3>
+                    <p>Методист програми</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="profile">
+
+            <h2>Профіль освітньої програми</h2>
+
+            <div class="frame-container">
+                <iframe 
+                    class="frame"
+                    src="https://drive.google.com/file/d/1z55GU8B8xONspc-5l_AXdxOsaH4Dsxne/preview">
+                </iframe>
+            </div>
+
+        </section>
+
+        <section class="video-section">
+
+            <h2>Відео про програму</h2>
+
+            <div class="frame-container">
+                <iframe 
+                    class="frame"
+                    src="https://www.youtube.com/embed/bVwK8GilNeQ?si=wg5huoWPws-kL5jE"
+                    title="YouTube video player"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+        </section>
+
+        <section class="grant-form">
+
+            <h2>Подати заявку на грантове фінансування</h2>
+
+            <div class="form-container">
+
+                <form method="POST" id="feedbackForm">
+
+                    <p>
+                        <input 
+                            type="text"
+                            placeholder="П.І.Б."
+                            name="fullname"
+                            required>
+                    </p>
+
+                    <p>
+                        <input 
+                            type="number"
+                            placeholder="Середній бал"
+                            name="avg_points"
+                            min="100"
+                            max="200"
+                            step="0.1"
+                            required>
+                    </p>
+
+                    <p>
+                        <input 
+                            type="url"
+                            placeholder="Портфоліо"
+                            name="portfolio"
+                            required>
+                    </p>
+
+                    <p>
+                        <textarea 
+                            placeholder="Есе"
+                            name="essay"
+                            required>
+                        </textarea>
+                    </p>
+
+                    <p>
+                        <button type="submit">
+                            Надіслати
+                        </button>
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Петро Петренко © ІФНТУНГ, 2026 р.</p>
+    </footer>
+
+</body>
+</html>
